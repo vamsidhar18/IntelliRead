@@ -68,7 +68,7 @@ A high-performance, AI-powered book recommendation system built with Java micros
 
 ## 🎯 Demo Features
 
-- **Live Admin Dashboard**: https://your-username.github.io/IntelliRead/
+- **🌐 Live Admin Dashboard**: https://vamsidhar18.github.io/IntelliRead/
 - **Interactive Analytics**: Real-time charts and insights
 - **Book Management**: CRUD operations with search
 - **User Analytics**: Reading patterns and preferences

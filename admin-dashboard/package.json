@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "IntelliRead Admin Dashboard - Intelligent Book Recommendation Platform",
   "private": true,
-  "homepage": "./",
+  "homepage": "https://vamsidhar18.github.io/IntelliRead",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
